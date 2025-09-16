@@ -2,6 +2,7 @@
 
 namespace Base\Module\Service\UserFields\Enumeration;
 
+
 interface UserFieldEnumEntity
 {
     public function getValuesParams(): array;

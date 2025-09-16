@@ -2,9 +2,11 @@
 
 namespace Base\Module\Src\UserFields\Enumeration;
 
+
 use CUserFieldEnum;
 use Base\Module\Exception\ModuleException;
 use Base\Module\Service\UserFields\Enumeration\UserFieldEnumEntity as IUserFieldEnumEntity;
+
 class UserFieldEnumEntity implements IUserFieldEnumEntity
 {
     private ?CUserFieldEnum $enumManager = null;
